@@ -96,16 +96,28 @@ the dependencies listed in `requirements.txt` first.
 - **Scatter plots and trend lines:** Visualise petal measurements and fitted
   linear relationships.
 - **Independent-samples t-test:** Compares means between pairs of Iris species.
-- **One-way ANOVA:** Compares petal length means across all three species.
+- **One-way ANOVA:** Compares petal length and petal width means across all
+  three species.
 
 ## Key results
 
-- Petal length differs substantially between the three species.
+- Petal length differs substantially between the three species: setosa has the
+  smallest mean (1.462 cm), followed by versicolor (4.260 cm), and virginica
+  has the largest mean (5.552 cm). The overall mean is 3.758 cm.
+- A normal curve describes the petal lengths within each species reasonably
+  well, but it does not describe the combined 150-flower distribution well
+  because the combined data is bimodal.
 - Across all 150 flowers, petal length and petal width have a strong positive
   Pearson correlation (`r = 0.963`).
-- Within each species, the correlation is weaker than across the combined
-  dataset.
-- The pairwise t-tests reject equal mean hypotheses for the reported species
-  pairs at α = 0.05.
+- The within-species correlations are weaker: versicolor is positive and
+  relatively strong (`r = 0.787`), while setosa (`r = 0.332`) and virginica
+  (`r = 0.322`) are weakly positive.
+- All six pairwise independent-samples t-tests reject equal mean hypotheses at
+  α = 0.05. The three species have significantly different mean petal lengths
+  and mean petal widths.
 - The one-way ANOVA for petal length rejects the hypothesis that all three
   species have the same mean (`F = 1180.161`, `p = 2.86e-91`).
+- The one-way ANOVA for petal width also rejects the hypothesis that all three
+  species have the same mean (`F = 960.007`, `p = 4.17e-85`).
+- Both ANOVA tests provide an overall indication of a difference, while the
+  pairwise t-tests identify which species pairs differ.
