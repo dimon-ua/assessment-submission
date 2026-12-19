@@ -32,7 +32,8 @@ hypothesis tests, and visualisations to answer four main problems:
    - Summarise the decisions for all pairwise tests.
 
 4. **Comparing species with ANOVA**
-   - Use one-way ANOVA to compare petal length across all three species.
+   - Use one-way ANOVA to compare petal length and petal width across all
+     three species.
    - Interpret the F-statistic and p-value.
    - Use the same 0.05 significance level for the overall hypothesis test.
 
@@ -121,3 +122,6 @@ the dependencies listed in `requirements.txt` first.
   species have the same mean (`F = 960.007`, `p = 4.17e-85`).
 - Both ANOVA tests provide an overall indication of a difference, while the
   pairwise t-tests identify which species pairs differ.
+- Running several t-tests increases the chance of a false positive. ANOVA
+  compares all three species in one overall test, then pairwise t-tests can
+  identify which species differ when the ANOVA result is significant.
